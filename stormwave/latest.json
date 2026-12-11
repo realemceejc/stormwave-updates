@@ -1,0 +1,10 @@
+{
+  "version": "1.0.11",
+  "url": "https://updates.stormforgeentertainment.com/stormwave/files/1.0.11/STORMWAVE-1.0.11.pkg",
+  "sha256": "1b31650cf284ae6b29f4f4435e7cd0cad687834fe4a53d8f27fe1bbc0314e47e",
+  "size": 52195427,
+  "minimumMacOS": "12.0",
+  "notes": "The modern Channel rack is back: Bigger pads, the whole clip on show, and the caption tells you which bars you're looking at.\nSteps for each drum: Tap the 16 pill on any drum to give it 4, 8, 16 or 32 steps, triplets (12, 24, 48) or dotted. Hats on 32, the rest on 16.\nRepeats every: Make one drum loop every 3, 5 or 7 steps for polyrhythms that slide against the beat.\nCrazy combos: Trap, Triplet hats, Drill bounce, Rolling 3s, Polyrhythm and Lazy kick set the whole kit in one tap. Or hit Surprise me.\nRolls by hand: Drag up on a hit to roll it. Double-click a hit to tune it, move a roll up or down, or make it get louder or quieter.\nClip length: The 4 bars pill in the editor bar shrinks or grows the clip (1 to 32 bars), or fits it to its notes.\nFind your beat is back: Start a Beat lets you pick a style, or find one you like by ear.\nEffects made easy: Looks shows your effects as simple tiles again; click one to open it, or its x to take it off.\nYour call: New beats and new vocals no longer get mix racks added by themselves. Pick them from Looks when you want them.",
+  "date": "2026-12-11",
+  "signature": "6c5d4df69977ab18e6426458b90e69f75c608c32f79b8a4167792216932ca801c701b62678e4b6c7e999624526e5aa33de81d1c910cf15d194e8882a4dbfc868c370c7d6f703ff06ebe68554932e60a5bc51c75ea99091b882016d5eb447a9680164ebaf0d19fb99b605c265a6c7e84f7623a90b37ddca3b2077fbb11ec7003d3358aaef56a8901f2dc004fe1e7aef6b3a431ef2dfa33ff615bdafd2a38041f6fda48885d6e4b0af97ce11b1e7bf21130549dd7543fe35109b84a4b784a913def585f438faccfdd0ad8cb0771f6e7ca392a9f1ff70db5f3167bee5a0e18de072badc1fee2bb790206d9239f988e79a17fc3cd7682a7e9d407a3a1b22ff16f811"
+}
